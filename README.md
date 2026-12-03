@@ -17,7 +17,7 @@ Para manter o código limpo, evitar repetição e facilitar análises comparativ
 - [x] Padronização das chaves municipais (`SG_UF`, `CD_MUNICIPIO`, `NM_MUNICIPIO`)
 - [x] Agregação de votos por turno, município e candidato (`groupby` + `agg`)
 - [x] Cálculo do total de votos por município/turno (`transform`) e percentual por candidato
-- [ ] Cruzamento com indicadores socioeconômicos do IBGE
+- [x] Cruzamento com indicadores socioeconômicos do IBGE
 - [ ] Visualizações e análises exploratórias
 
 ## Tecnologias
