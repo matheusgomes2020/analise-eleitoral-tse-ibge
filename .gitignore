@@ -1,0 +1,65 @@
+# ==========================================
+# Dados brutos e bases pesadas (TSE / IBGE)
+# ==========================================
+*.csv
+*.zip
+*.parquet
+*.xlsx
+*.xls
+*.db
+*.sqlite
+*.sqlite3
+
+# Pastas comuns de armazenamento de dados
+dados/
+data/
+bases/
+raw/
+brutos/
+processados/
+
+# ==========================================
+# Jupyter Notebook
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ==========================================
+# Python (Cache e Ambientes Virtuais)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Variáveis de ambiente e segredos
+# ==========================================
+.env
+.env.local
+
+# ==========================================
+# Temporários, Logs, IDEs e Sistema
+# ==========================================
+temp/
+tmp/
+*.tmp
+*.log
+*.bak
+
+# Configurações locais de editores
+.vscode/
+.idea/
+
+# Arquivos ocultos do Windows / macOS
+Thumbs.db
+desktop.ini
+.DS_Store
